@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /emas/
+
+    RewriteRule ^([a-zA-Z0-9-]+)/?$ index.php?parno=$1 [L,QSA]
+</IfModule>
+
+<Files "google2340b5b8b5671560.html">
+    Order Allow,Deny
+    Allow from all
+</Files>
+
